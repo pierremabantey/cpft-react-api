@@ -1,0 +1,27 @@
+body { 
+  font-family: Arial, sans-serif; 
+  background-color: #f4f6f8; 
+} 
+ 
+#root { 
+  max-width: 800px; 
+  margin: 40px auto; 
+  background-color: white; 
+  padding: 25px; 
+  border-radius: 10px; 
+} 
+ 
+input { 
+  padding: 10px; 
+  margin-right: 10px; 
+  margin-bottom: 10px; 
+} 
+ 
+button { 
+  padding: 10px 15px; 
+  cursor: pointer; 
+} 
+ 
+div { 
+  box-sizing: border-box; 
+} 
